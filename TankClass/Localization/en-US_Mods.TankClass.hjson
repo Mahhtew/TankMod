@@ -1,0 +1,99 @@
+# This file will automatically update with entries for new content after a build and reload.
+
+Items: {
+	ReinforcedStoneKanabō: {
+		DisplayName: Reinforced Stone Kanabō
+		Tooltip: ""
+	}
+
+	ReinforcedStoneHelmet: {
+		DisplayName:
+			'''
+			Reinforced Stone Helmet
+			[c/FFFF00:-Tank Class-]
+			'''
+		Tooltip: 2% damage reduction
+	}
+
+	ReinforcedStoneChestplate: {
+		DisplayName:
+			'''
+			Reinforced Stone Chestplate
+			[c/FFFF00:-Tank Class-]
+			'''
+		Tooltip: 2% damage reduction
+	}
+
+	ReinforcedStoneGreaves: {
+		DisplayName:
+			'''
+			Reinforced Stone Greaves
+			[c/FFFF00:-Tank Class-]
+			'''
+		Tooltip:
+			'''
+			10% decreased movement speed
+			2% damage reduction
+			'''
+	}
+
+	ReinforcedStone: {
+		DisplayName: Reinforced Stone
+		Tooltip: ""
+	}
+
+	Tiles.CompressorTile.MapEntry: Compressor
+
+	Compressor: {
+		DisplayName: Compressor
+		Tooltip: ""
+	}
+
+	ReinforcedStoneBlock: {
+		DisplayName: Reinforced Stone Block
+		Tooltip: ""
+	}
+
+	ReinforcedIronBlock: {
+		Tooltip: ""
+		DisplayName: Reinforced Iron Block
+	}
+
+	CompressedStoneGreaves: {
+		Tooltip: ""
+		DisplayName: Compressed Stone Greaves
+	}
+
+	CompressedStoneChestplate: {
+		Tooltip: ""
+		DisplayName: Compressed Stone Chestplate
+	}
+
+	CompressedStoneHelmet: {
+		DisplayName: Compressed Stone Helmet
+		Tooltip: ""
+	}
+
+	CompressedStoneKanabō: {
+		DisplayName: Compressed Stone Kanabō
+		Tooltip: ""
+	}
+
+	CompressedIronBlock: {
+		DisplayName: Compressed Iron Block
+		Tooltip: ""
+	}
+
+	CompressedStoneBlock: {
+		DisplayName: Compressed Stone Block
+		Tooltip: ""
+	}
+}
+
+Tiles: {
+	CompressorTile.MapEntry: Compressor
+	ReinforcedStoneTile.MapEntry: Reinforced Stone Tile
+	ReinforcedIronTile.MapEntry: Reinforced Iron Tile
+	CompressedStoneTile.MapEntry: Compressed Stone Tile
+	CompressedIronTile.MapEntry: Compressed Iron Tile
+}
